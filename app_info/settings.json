@@ -1,0 +1,7 @@
+{
+  "isin_file": "app_info/current_isins.txt",
+  "save_folder": "C:/Users/felix/Downloads",
+  "save_name": "isins_updated.xlsx",
+  "stealth_mode": false,
+  "debug_mode": true
+}

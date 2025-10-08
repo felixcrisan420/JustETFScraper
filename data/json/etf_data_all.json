@@ -1,0 +1,33 @@
+[
+  {
+    "ISIN": "IE000YYE6WK5",
+    "Price": "49.92",
+    "52w L/H": "27.0 / 8250.14",
+    "Simbol": null,
+    "Numele Companiei": null,
+    "Monedă": null,
+    "Tip ETF": "UCITS",
+    "Fund Provider": null,
+    "Index Track": null,
+    "USA Exposure (%)": null,
+    "Return per Risk - 1y": null,
+    "Return per Risk - 3y": null,
+    "Return per Risk - 5y": null,
+    "Fund Size": "EUR 5,511 m",
+    "Holdings": "29",
+    "1Y %": null,
+    "5Y %": null,
+    "MAX %": null,
+    "Valoare Start": null,
+    "Valoare Actual": null,
+    "CAGR": null,
+    "Volatility (1Y)": null,
+    "TER": "0.55% p.a.",
+    "Spread": "0.02%",
+    "Spread %": "2.0",
+    "Fund Domicile": null,
+    "Ireland": false,
+    "Distribution policy": "Accumulating",
+    "Replication": "Physical"
+  }
+]

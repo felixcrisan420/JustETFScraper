@@ -1,0 +1,5 @@
+{
+  "isin_file": "app_info/current_isins.txt",
+  "save_folder": "data/xlsx",
+  "save_name": "etf_data_all.xlsx"
+}
